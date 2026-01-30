@@ -104,11 +104,12 @@
                         <select name="course" class="form-control" id="courseSelect" required>
                             <option value="" selected disabled>Select Your Course</option>
                             <option value="MBA">MBA</option>
-				<option value="MCA">MCA</option>
-                 <option value="MA">MA</option>
-                 <option value="BBA">BBA</option>
-                 <option value="BCOM">BCOM</option>
-			<option value="BCA">BCA</option>
+				                    <option value="MCA">MCA</option>
+                            <option value="MA">MA</option>
+                            <option value="BBA">BBA</option>
+                            <option value="BCOM">BCOM</option>
+			                      <option value="BCA">BCA</option>
+                            <option value="MSC">MSC</option>
                           </select>
 
                         <!-- <label>State<span class="sp-text">*</span></label> -->
@@ -148,6 +149,7 @@
                         <input type="hidden" name="form_name" id="form_name" class="form-control"
                             value="Download Placement">
                             <input type="hidden" name="brochure_pdf" id="brochure_pdf">
+                            <input type="hidden" name="show_brochure" value="yes">
                         <input type="hidden" name="sub_source" id="sub_source" class="form-control" value="">
                         <input type="hidden" name="utm_source" id="utm_source" class="form-control" value="">
                         <input type="hidden" name="utm_campaign" id="utm_campaign" class="form-control" value="">
@@ -243,37 +245,6 @@
         document.getElementById('disclaimerModal').style.display = 'none';
     }
     </script>
-
-	
-
-
-<script>
-document.addEventListener('submit', function (event) {
-
-  const form = event.target;
-
-  if (form.id !== 'enquiry-form') return;
-
-  const courseSelect = form.querySelector('select[name="course"]');
-  const brochurePDF = form.querySelector('#brochure_pdf').value;
-
-  if (!courseSelect.value) {
-    alert('Please select a course before submitting the form.');
-    event.preventDefault();
-    return false;
-  }
-
-  if (!brochurePDF) {
-    alert('Brochure not found.');
-    event.preventDefault();
-    return false;
-  }
-
-  // Open the correct PDF
-  window.open(brochurePDF, '_blank');
-
-});
-</script>
 	
 
 

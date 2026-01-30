@@ -15,18 +15,16 @@
 			<input type="tel" id="phone" name="phone" class="form-control" placeholder="Enter Your Number" required>
 			<div id="error-message">Invalid phone number</div>
 		
-		<select name="course" class="form-control" id="course" required>
-			<option value="" hidden>Select Your Course</option>
-    
-                 <option value="MBA">MBA</option>
-				<option value="MCA">MCA</option>
-                 <option value="MA">MA</option>
-                 <option value="BBA">BBA</option>
-                 <option value="BCOM">BCOM</option>
-			<option value="BCA">BCA</option>
-			 	
-
-		</select>
+		<select name="course" class="form-control" id="courseSelect" required>
+                            <option value="" selected disabled>Select Your Course</option>
+                            <option value="MBA">MBA</option>
+				                    <option value="MCA">MCA</option>
+                            <option value="MA">MA</option>
+                            <option value="BBA">BBA</option>
+                            <option value="BCOM">BCOM</option>
+			                      <option value="BCA">BCA</option>
+                            <option value="MSC">MSC</option>
+                          </select>
 
 
 		<select name="state" class="form-control" id="state" required>

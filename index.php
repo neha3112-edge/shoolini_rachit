@@ -23,9 +23,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <h1>Shoolini Online University</h1>
                          <h2 style="font-size:17px;">Globally Recognised, Outcome-Based Online Programs</h2>
                         <h3>India’s First Pay-After-Placement Online Degree Provider</h3>
-                          <h2>MBA | MCA | MA | BCOM | BBA | BCA   </h2>
+                          <h2>MBA | MCA | MA | Msc | BCOM | BBA | BCA   </h2>
                
-                        <button class="download-brochure-btn" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_mba.pdf">Download Brochure <i class="fa fa-download"></i></button>
+                        <button class="download-brochure-btn program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_mba.pdf">Download Brochure <i class="fa fa-download"></i></button>
                     </div>
                 </div>
                 <div class="col-md-4">
@@ -62,17 +62,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                      <div class="image-container">
                         <img src="assets/img/nirf.png" alt="approval">
-                        <p><span class="R1">#70</span> NIRF <br>India Rankings</p>
+                        <p><span class="R1">#69</span> NIRF <br>India Rankings</p>
                     </div>
 
                     <div class="image-container">
                         <img src="assets/img/rank-23.webp" alt="approval">
-                        <p><span class="R1">TOP 2OO </span> Impact Rankings<br>
+                        <p><span class="R1">TOP 1OO </span> Impact Rankings<br>
 </p>
                  </div>
                 <div class="image-container">
                     <img src="assets/img/the-ranking.webp" alt="approval">
-                    <p><span class="R1">#2 </span> THE World <br>University Rankings</p>
+                    <p><span class="R1">#1 </span> THE World <br>University Rankings</p>
                 </div>
                     <div class="image-container">
                         <img src="assets/img/qs.webp" alt="approval">
@@ -102,12 +102,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="program-cnt">
                     <h2>Master of Business Administration</h2>
                     <p><i class="fa-solid fa-clock"></i> 24 Month</p>
-                    <p>Shoolini University MBA develops business leadership skills with specializations, flexible learning, and career-focused curriculum.
-</p>
+                    <p>Shoolini Online University offers an online MBA course by leading industry experts from the world’s top 1% companies, with a 2-year duration. Shoolini University online MBA develops learners' careers in sales manager, brand manager, and many more, as per industry demand.</p>
+                    
                     <div class="programs-brochure">
                     <button class="program-btn" onclick="openPopup()">Apply now</button>
-                    <button class="download-brochure" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_mba.pdf">Download Brochure <i class="fa fa-download"></i></button>
-                    <!-- <button class="download-brochure" onclick="downloadbrochure()">Downalod Brochure 
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_mba.pdf">Download Brochure <i class="fa fa-download"></i></button>
+                    <!-- <button class="download-brochure program-btn" onclick="openBrochurePopup(this)">Downalod Brochure 
                         <i class="fa-solid fa-download"></i></button> -->
                     </div>
                     </div>
@@ -121,11 +121,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <h2>Master of Arts</h2>
                     <p><i class="fa-solid fa-clock"></i> 24 Month</p>
                     
- <p>Shoolini Online MA offers deep subject knowledge, research-based learning, and flexible study options for postgraduates.
-</p>
+ <p>Shoolini Online University offers an online MA course with a 2-year duration. 100% in online mode, providing expert faculty, creative writings, and more. The online MA course prepares students for careers like PR&Advertising, Language expert &Translation services, and literature researchers.</p>
                     <div class="programs-brochure">
                     <button class="program-btn" onclick="openPopup()">Apply now</button>
-                    <button class="download-brochure" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_ma.pdf">Downalod Brochure 
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_ma.pdf">Downalod Brochure 
                         <i class="fa fa-download"></i></button>
                     </div>
                    
@@ -140,12 +139,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="program-cnt">
                     <h2>Master of Computer Application</h2>
                     <p><i class="fa-solid fa-clock"></i> 24 Month</p>
-                   <p>The Online MCA program focuses on advanced computing, programming, and IT skills for tech-driven careers.
+                   <p>Shoolini University Online MCA program is designed to help students excel with the knowledge and skills in computing. Shoolini University Online MCA course with IT industry-ready specializations in AI and machine learning (AIML), Full Stack Development, and Data Science.
 
 </p>
                     <div class="programs-brochure">
                     <button class="program-btn" onclick="openPopup()">Apply now</button>
-                    <button class="download-brochure" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_mca.pdf">Downalod Brochure 
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_mca.pdf">Downalod Brochure 
                         <i class="fa fa-download"></i></button>
                     </div>
                    
@@ -156,17 +155,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 		
        <div class="row">
-            <div class="col-md-4">
+
+       <div class="col-md-4">
                 <div class="program-box">
-                    <img src="assets/img/bba-shoolini.webp" alt="BBA">
+                    <img src="assets/img/msc.webp" alt="BBA">
                     <div class="program-cnt">
-                    <h2>Bachelor of Business Administration</h2>
-                    <p><i class="fa-solid fa-clock"></i> 36 Month</p>
-                    <p>Shoolini Online BBA builds strong business fundamentals with modern tools, leadership training, and practical applications.
+                    <h2>Master of Science</h2>
+                    <p><i class="fa-solid fa-clock"></i> 24 Month</p>
+                    <p>Shoolini Online University is offering an online MSC course with a 2-year duration. 100% in online mode to give learners more time to unlock their potential in Data Science, Data Analysis, Machine learning Engineering, BI Analysis, and AI Specialisation. An online MSC course from Shoolini builds strong skills that meet market standards.
 </p>
                     <div class="programs-brochure">
                     <button class="program-btn" onclick="openPopup()">Apply now</button>
-                    <button class="download-brochure" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_bba.pdf">Downalod Brochure 
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_msc.pdf">Downalod Brochure 
                         <i class="fa fa-download"></i></button>
                     </div>
                     </div>
@@ -180,12 +180,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="program-cnt">
                     <h2>Bachelor of Commerce</h2>
                     <p><i class="fa-solid fa-clock"></i> 36 Month</p>
-                    <p>Shoolini Online BCom provides a strong foundation in commerce, finance, and accounting through flexible digital learning.
+                    <p>Shoolini Online University offers an online B.COM (Hons.) course with a 3-year duration in 100% mode. Online B.COM course with specializations in accounting, finance, and taxation. Online B.COM from Shoolini creates a strong foundation with commerce, finance, and accounting through flexible digital learning.
 
 </p>
                     <div class="programs-brochure">
                     <button class="program-btn" onclick="openPopup()">Apply now</button>
-                    <button class="download-brochure" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_bcom.pdf">Downalod Brochure 
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_bcom.pdf">Downalod Brochure 
                         <i class="fa fa-download"></i></button>
                     </div>
                    
@@ -200,11 +200,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="program-cnt">
                     <h2>Bachelor of Computer Application</h2>
                     <p><i class="fa-solid fa-clock"></i> 36 Month</p>
-                    <p>BCA from Shoolini Online prepares students in programming, databases, and software development for tech industry roles.
+                    <p>Shoolini University Online BCA program is available in 100% mode with 100% placement support. Online BCA  course with specializations in Artificial Intelligence and machine learning, Full-Stack Development, and data science. Shoolini University Online BCA creates a strong foundation for career pathways in software developer, ITmanager.
 </p>
                     <div class="programs-brochure">
                     <button class="program-btn" onclick="openPopup()">Apply now</button>
-                    <button class="download-brochure" onclick="downloadbrochure()" data-pdf="assets/brochures/shoolini_bca.pdf">Downalod Brochure 
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_bca.pdf">Downalod Brochure 
                         <i class="fa fa-download"></i></button>
                     </div>
                    
@@ -212,6 +212,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                 </div>
             </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="program-box">
+                    <img src="assets/img/bba-shoolini.webp" alt="BBA">
+                    <div class="program-cnt">
+                    <h2>Bachelor of Business Administration</h2>
+                    <p><i class="fa-solid fa-clock"></i> 36 Month</p>
+                    <p>Shoolini Online University is offering an online BBA course with a 3-year duration. Pay-After-Placement. Online BBA course with specializations in HR Management, Financial Management, Marketing Management, Computer Science, and Digital Marketing to help students meet the ongoing industry demand.
+</p>
+                    <div class="programs-brochure">
+                    <button class="program-btn" onclick="openPopup()">Apply now</button>
+                    <button class="download-brochure program-btn" onclick="openBrochurePopup(this)" data-pdf="assets/brochures/shoolini_bba.pdf">Downalod Brochure 
+                        <i class="fa fa-download"></i></button>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
  
 
@@ -231,15 +251,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       
                     <h2>About Shoolini Online University</h2>
                  
-                    <p>Shoolini Online University is a part of Shoolini University, a top-ranked private university located in Solan, Himachal Pradesh. Known for academic innovation and strong placement support, Shoolini is NAAC A+ accredited and recognized by UGC, NIRF, QS, and THE rankings. Shoolini Online is India’s first to offer Pay-After-Placement online degrees, focusing on outcome-based education where students pay full fees only after securing a job or higher education placement. 
-                    <br><br>
-                    Shoolini Online programs are flexible, industry-aligned, and globally respected, making them ideal for today’s competitive world. With expert faculty, career coaching, and 24/7 digital access, Shoolini Online ensures your learning journey is smooth, practical, and future-ready.
+                    <p>In Solan, Himachal Pradesh, Shoolini University opened its doors in 2009. Shoolini Online University is the extension of Shoolini University. The mission of Shoolini University is "to strengthen the social and economic society through new innovations and knowledgeable methods." Shoolini University has been approved by UGC/NIRF and holds the NAAC A+ certification. Shoolini University aims to promote students' creative potential via fair and great opportunities. Shoolini Online University is India’s first online university to offer Pay-Ater-Placement, aiming to shape students' future placements in an impactful way. Shoolini University offers 24/7 digital access, its experienced faculty, and career coaching to the students for today’s competitive world. The University ensures students' learning journey is smooth, practical, and future-ready with its top services and facilities. </p>
 
- </p>
                     <div class="howwork">
                         <h3>Here’s how it works:</h3>
                        <h4>Pay 70% upfront and the remaining 30% after placement.</h4>
-                       <p> <i class="fa-solid fa-user-tie"></i>&nbsp; Pay-After-Placement</p>
+                       <p> <i class="fa-solid fa-user-tie"></i>&nbsp; Pay-After-Placement: Why Students Trust Shoolini Online University</p>
                     </div>
                 </div>
   <div class="col-md-6">
@@ -264,28 +281,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="career-info1">
                         <h4>Accreditations & Global Recognition
 </h4>
-                        <p>Shoolini Online is UGC-entitled, NAAC A+ accredited, NIRF-ranked, WES-approved, and international recognized by QS.</p>
+                        <p>The Shoolini Online University degree is entitled by UGC, accredited by NAAC A+ with NIRF- 69th rank, approved by WES, and internationally recognized by QS.</p>
                     </div>
 
                     <div class="career-info2">
                     <h4>Pay-After-Placement Option</h4>
-                    <p>Offers a unique Pay-After-Placement model in select programs, reducing student burden and increasing career confidence.
-<p>
+                    <p>The Shoolini Online University offers a unique solution to students who are juggling with finances. Its  Pay-After-Placement model in selected programs reduces student burden and increases career confidence.<p>
                     </div>
                 </div>
 
            <div id="career1">
                     <div class="career-info2">
                         <h4>Strong Placement Record</h4>
-                        <p>Shoolini ensures top placements with high packages, strong industry ties, coaching, and thousands of job offers.
-<p>
+                        <p>The Shoolini Online University helps students with the best placement cell. The university also ensures 100% placements with high packages, the help of strong industry ties, coaching, and thousands of job offers.<p>
                     </div>
 
                     <div class="career-info1">
-                    <h4> Flexible & Industry-Relevant Learning
-</h4>
-                    <p>Provides 24/7 online access, industry-aligned content, expert mentorship, modern LMS, and trending skills like AI/ML.
-<p>
+                    <h4>Flexible & Industry-Relevant Learning</h4>
+                    <p>The Shoolini Online University offers 24/7 online access, industry-demand content, expert and experienced mentorship, modern tools such as LMS, trending skills like AI/ML, and more.<p>
                     </div>
                     </div>
 
@@ -300,7 +313,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <section id="placement">
         <div class="container">
             <h2>Top Recruiters of <b>Shoolini University</b></h2>
-            <div class="row">
+
+            <img class="desktop_partiner" src="assets/img/partiner-desktop.webp">
+            <img class="mobile_partiner" src="assets/img/partner-mobile.webp">
+            <!-- <div class="row">
                 <div class="col-md-2" id="placement-img">
         
                     <img src="assets/img/bio-DES.webp" alt="placement1">
@@ -342,7 +358,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <div class="col-md-2" id="placement-img">
                     <img src="assets/img/shoolini-placment5.webp" alt="placement1">
                 </div>
-            </div>
+            </div> -->
         </div>
     </section>
 
@@ -352,57 +368,56 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <h2>Frequently Asked Questions</h2>
                 <div class="accordionWrapper">
                     <div class="accordionItem open">
-                        <h3 class="accordionItemHeading">Q1. What courses are available at Shoolini Online University?
+                        <h3 class="accordionItemHeading">Q1.What sort of courses are offered online that can be studied at Shoolini Online University?
 
                         </h3>
                         <div class="accordionItemContent">
-                            <p> Shoolini Online University offers programs like MBA, BBA, and BCA through flexible online learning.
+                            <p> The Shoolini University online courses, like UG and PG in a variety of areas, including MBA, MA, MCA, MSC, B.COM, BBA, and BCA, are accessible via the internet.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="accordionItem close">
+                        <h3 class="accordionItemHeading">Q2. What is the Pay-After-Placement policy at Shoolini Online University?
+
+
+</h3>
+                        <div class="accordionItemContent">
+                            <p>Through the Pay-After-Placement policy, which requires students to pay 30% after placement and 70% during the Shoolini University course, the University provides students with a sense of security and a concentration on education.
+
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="accordionItem close">
+                        <h3 class="accordionItemHeading">Q3. Why should students enroll in the Shoolini University Course MBA?
+
+</h3>
+                        <div class="accordionItemContent">
+                            <p>The Shoolini online MBA focuses on the practical as well as the theoretical knowledge. It also provides real-time industry exposure through real projects. In the Shoolini Online MBA program, students can pick any twospecializations amongn 10+ in-demand fields.
 
                             </p>
                         </div>
                     </div>
 
                     <div class="accordionItem close">
-                        <h3 class="accordionItemHeading">Q2. What is the fee structure at Shoolini Online University?
-
-
+                        <h3 class="accordionItemHeading">Q4. How can a student apply for the Shoolini University course?
 </h3>
                         <div class="accordionItemContent">
-                            <p>Shoolini University fees follow a Pay-After-Placement model—pay 70% during the course and 30% after placement.
-
-                            </p>
-                        </div>
-                    </div>
-
-
-                    <div class="accordionItem close">
-                        <h3 class="accordionItemHeading">Q3. Is Shoolini MBA a good choice?
-
-</h3>
-                        <div class="accordionItemContent">
-                            <p>Yes, the Shoolini MBA focuses on practical skills, industry exposure, and career readiness.
-
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="accordionItem close">
-                        <h3 class="accordionItemHeading">Q4. How can I apply for Shoolini University online courses?
-</h3>
-                        <div class="accordionItemContent">
-                            <p>You can apply online by visiting the official website and completing the admission form.
+                            <p>Shoolini Online University's admissions process and academic program are both fully conducted online. Students can submit applications online by going to the official website and filling out the online application form with all the required details.
 
                             </p>
                         </div>
                     </div>
 
                       <div class="accordionItem close">
-                        <h3 class="accordionItemHeading">Q5. What makes Shoolini Online different from others?
+                        <h3 class="accordionItemHeading">Q5. How is Shoolini Online University different from others?
 
 
 </h3>
                         <div class="accordionItemContent">
-                            <p>Shoolini Online stands out for its job-focused learning and innovative Pay-After-Placement option.
+                            <p>Shoolini University is recognized by various platforms more than what is required to conduct online courses, and this is the first university to offer a Pay-After-Placement model among other online universities.
 
 
                             </p>
@@ -593,44 +608,30 @@ function toggleItem() {
     
 
 <script>
-let selectedPDF = "";
-
-/* Called from button onclick */
-function downloadbrochure() {
-  const btn = event.currentTarget; // get clicked button
-  selectedPDF = btn.getAttribute('data-pdf');
-
-  if (!selectedPDF) {
-    alert('Brochure PDF not found.');
+function openBrochurePopup(btn) {
+  const pdf = btn.getAttribute('data-pdf');
+  if (!pdf) {
+    alert('PDF not found');
     return;
   }
 
-  // set hidden input value
-  const pdfInput = document.getElementById('brochure_pdf');
-  if (pdfInput) {
-    pdfInput.value = selectedPDF;
-  }
+  // store PDF path
+  document.getElementById('brochure_pdf').value = pdf;
 
-  // open modal
+  // open popup
   document.getElementById('downloadbrochuremodal').style.display = 'block';
 }
 
-/* FORM SUBMIT HANDLER */
-document.addEventListener('submit', function (event) {
-  const form = event.target;
+document.getElementById('enquiry-form1').addEventListener('submit', function () {
 
-  if (form.id !== 'enquiry-form1') return;
+  const pdf = document.getElementById('brochure_pdf').value;
 
-  const brochurePDF = form.querySelector('#brochure_pdf').value;
-
-  if (!brochurePDF) {
-    alert('Brochure not found.');
-    event.preventDefault();
-    return false;
+  if (pdf) {
+    // 🔥 THIS OPENS BEFORE FORM SUBMITS
+    window.open(pdf, '_blank');
   }
 
-  // open PDF
-  window.open(brochurePDF, '_blank');
+  // allow normal form submit → mail.php
 });
 </script>
 

@@ -20,6 +20,7 @@
                 <li>MA English Literature</li>
                 <li>MBA (Master of Business Administration)</li>
 				<li>MCA (Master of Computer Application)</li>
+                <li>Msc (Master of Science)</li>
             </div>
         
             </div><!--end of col-->
